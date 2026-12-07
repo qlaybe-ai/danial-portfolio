@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Даниал Нарымбаев — SMM-маркетолог</title>
+<meta name="description" content="SMM-маркетолог, опыт более 5 лет. 30+ проектов, 13 ниш. Строю контент, который приносит лояльность и продажи.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Даниал Нарымбаев — SMM-маркетолог">
+<meta property="og:description" content="Строю контент, который продаёт. 5+ лет, 30+ проектов, 13 ниш.">
+<meta property="og:image" content="img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FF5A1F">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a bright, confident one-page CV for founders and HR; short sentences, real facts.
+   IDEA: an index of work: big case names you open one by one, like a portfolio contents page.
+   PICTURE: the case index itself; an orange sun disc behind the portrait echoes the accent.
+   COLOUR and TYPE: white paper, black ink, one warm orange for what matters. SF Pro display, bold (Inter Tight where SF is absent), Onest text.
+   LAYOUT: centred column; hero, segments, case index with screenshots, five steps, HR facts, orange contact band. Light only, by request. */
+:root{color-scheme:light;--bg:#FFFFFF;--warm:#FFF3EA;--ink:#141210;--muted:#6E6862;--line:#ECE6E0;--or:#FF5A1F;--or2:#FF8A4C;--or-ink:#C2410C;
+  --d:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Inter Tight","Helvetica Neue",system-ui,sans-serif;--f:"Onest",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box;min-width:0}
+h1,h2,h3,h4,.brand,.n b,.seg b,.ci .nm,.cs-sub,.res-card .rh,.kf,.cs-m h4,.st b,.poster b,.kpi b,.contact h2{font-weight:700!important;letter-spacing:-.025em}
+.hero h1{font-weight:800!important}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--f);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+h1,h2,h3{margin:0;font-family:var(--d);font-weight:500;letter-spacing:-.03em;line-height:1.08;text-wrap:balance}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+section{padding-block:clamp(60px,8vw,110px)}
+.label{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:500;color:var(--muted);margin:0 0 18px}
+.label::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--or)}
+.h2{font-size:clamp(26px,3.4vw,40px);margin-bottom:clamp(28px,4vw,48px);max-width:22ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-weight:500;font-size:16px;white-space:nowrap;transition:transform .25s,background .2s}
+.btn:hover{background:var(--or)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:18px;height:18px;transition:transform .25s}
+.btn:hover svg{transform:translate(2px,-2px)}
+.btn.line{background:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn.line:hover{background:var(--ink);color:#fff}
+
+/* header */
+.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);padding-top:env(safe-area-inset-top,0px);transition:box-shadow .3s}
+.top.sc{box-shadow:0 1px 0 var(--line)}
+.top .wrap{display:flex;align-items:center;gap:28px;height:64px}
+.brand{font-family:var(--d);font-weight:600;font-size:16px;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px}
+.brand i{width:10px;height:10px;border-radius:50%;background:var(--or)}
+.top nav{display:flex;gap:24px;font-size:15px;color:var(--muted)}
+.top nav a{text-decoration:none}.top nav a:hover{color:var(--ink)}
+.top .btn{min-height:40px;padding:0 18px;font-size:14px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding-block:clamp(40px,6vw,88px) clamp(48px,6vw,80px)}
+.hero::before{content:"";position:absolute;right:-12vw;top:-18vw;width:56vw;height:56vw;max-width:820px;max-height:820px;border-radius:50%;background:radial-gradient(circle at 40% 40%,#FFE3D1,rgba(255,243,234,0) 68%);pointer-events:none}
+.hero-g{position:relative;display:block}
+.role{font-size:15px;font-weight:500;color:var(--or-ink);margin:0 0 18px;display:inline-flex;align-items:center;gap:8px;background:var(--warm);padding:6px 14px;border-radius:99px}
+.hero h1{font-size:clamp(46px,9.4vw,132px);line-height:.94;letter-spacing:-.045em;font-weight:800}
+.hero h1 span{color:#B9B1A9}
+.hero .sub{font-size:clamp(20px,2.3vw,28px);line-height:1.3;letter-spacing:-.01em;margin:22px 0 0;font-weight:500}
+.kpi{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:22px;font-size:16px;color:var(--muted)}
+.kpi b{font-family:var(--d);font-weight:500;font-size:15px;color:#fff;background:var(--or);padding:8px 16px;border-radius:99px}
+.hero .ctas{margin-top:34px;display:flex;flex-wrap:wrap;gap:10px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(44px,6vw,76px);position:relative}
+.n{background:var(--warm);border-radius:22px;padding:22px 24px}
+.n b{display:block;font-family:var(--d);font-size:clamp(34px,4.4vw,54px);font-weight:500;letter-spacing:-.04em;line-height:1}
+.n b em{font-style:normal;color:var(--or)}
+.n span{display:block;margin-top:10px;font-size:15px;color:var(--muted);line-height:1.45}
+
+/* segments */
+.segs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.seg{position:relative;overflow:hidden;border:1.5px solid var(--line);border-radius:22px;padding:26px 24px;min-height:120px;display:flex;align-items:flex-end;justify-content:space-between;gap:12px;transition:border-color .3s,color .3s}
+.seg b{font-family:var(--d);font-weight:500;font-size:clamp(20px,2.2vw,26px);letter-spacing:-.02em;position:relative;z-index:1}
+.seg i{width:12px;height:12px;border-radius:50%;background:var(--or);flex:none;position:relative;z-index:1;transition:background .3s,transform .4s}
+.seg::before{content:"";position:absolute;left:-10%;bottom:-60%;width:120%;padding-bottom:120%;border-radius:50%;background:var(--or);transform:scale(0);transform-origin:50% 100%;transition:transform .55s cubic-bezier(.2,.8,.2,1)}
+@media (hover:hover){.seg:hover{border-color:var(--or);color:#fff}.seg:hover::before{transform:scale(1)}.seg:hover i{background:#fff;transform:scale(1.4)}}
+
+/* case index */
+.cases-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:clamp(24px,3vw,40px)}
+.cases-head .h2{margin:0}
+.cases-head p{margin:0;color:var(--muted);font-size:15px}
+.idx{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--ink)}
+.ci{border-bottom:1.5px solid var(--line);position:relative}
+.ci-h{display:grid;grid-template-columns:40px 56px minmax(0,1fr) auto auto;align-items:center;gap:18px;width:100%;padding:26px 8px;position:relative;z-index:1;transition:color .3s,padding .4s cubic-bezier(.2,.8,.2,1)}
+.ci .no{font-family:var(--d);font-size:14px;color:var(--muted);transition:color .3s}
+.lg{width:56px;height:56px;border-radius:16px;background:var(--lb,#fff);box-shadow:inset 0 0 0 1px var(--line);display:grid;place-items:center;overflow:hidden;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.lg img{width:100%;height:100%;object-fit:contain}
+.lg.fill img{width:100%;height:100%;object-fit:cover}
+.lg.txt{background:var(--ink);color:#fff;font-family:var(--d);font-size:13px;font-weight:600}
+.ci.open .lg{transform:rotate(-6deg) scale(1.06)}
+.ci .nm{font-family:var(--d);font-weight:500;font-size:clamp(24px,4vw,48px);letter-spacing:-.035em;line-height:1.05;overflow-wrap:anywhere}
+.ci .mt{font-size:15px;color:var(--muted);text-align:right;max-width:280px;transition:color .3s}
+.go{display:flex;align-items:center;gap:12px}
+.hint{font-size:14px;font-weight:600;color:var(--or-ink);white-space:nowrap}
+.hint::before{content:"Открыть кейс"}
+.ci.open .hint::before{content:"Свернуть"}
+.ci.open .hint{color:var(--muted)}
+.ci .pl{position:relative;width:44px;height:44px;border-radius:50%;background:var(--or);color:#fff;display:grid;place-items:center;transition:transform .4s cubic-bezier(.2,.8,.2,1),background .3s,color .3s}
+.ci .pl::after{content:"";position:absolute;inset:0;border-radius:50%;animation:pulse 1.8s ease-out infinite}
+.ci.open .pl::after{animation:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,90,31,.55)}70%{box-shadow:0 0 0 14px rgba(255,90,31,0)}100%{box-shadow:0 0 0 0 rgba(255,90,31,0)}}
+.ci .pl svg{width:16px;height:16px}
+@media (hover:hover){.ci-h:hover{padding-left:22px}.ci-h:hover .pl{transform:scale(1.08)}.ci-h:hover .nm{color:var(--or)}}
+.ci.open .pl{transform:rotate(45deg);background:var(--ink);color:#fff}
+.ci.open .nm{color:var(--or)}
+.ci-p{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s cubic-bezier(.2,.8,.2,1)}
+.ci.open .ci-p{grid-template-rows:1fr}
+.ci-p>div{overflow:hidden}
+.ci-b{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 296px;gap:clamp(20px,3.2vw,44px);padding:8px 8px 44px;align-items:stretch}
+.cs-l{display:flex;flex-direction:column;gap:18px}
+.cs-sub{font-family:var(--d);font-weight:600;font-size:clamp(18px,1.7vw,21px);line-height:1.25;letter-spacing:-.015em;color:var(--or)}
+.cs-sub small{display:block;font-family:var(--f);font-weight:500;font-size:14px;color:var(--muted);letter-spacing:0;margin-top:6px}
+.cs-ctx{margin:0;color:var(--muted);font-size:16.5px;line-height:1.55}
+.cs-goal{margin:0;font-weight:600;font-size:17px;line-height:1.45}
+.res-card{background:var(--warm);color:var(--ink);border-radius:22px;padding:22px 24px;position:relative;overflow:hidden;box-shadow:inset 0 0 0 1.5px #FFD8C4}
+.res-card .rh{display:flex;align-items:center;gap:12px;font-family:var(--d);font-weight:600;font-size:20px;letter-spacing:-.01em;margin-bottom:10px}
+.res-card .rh svg{width:28px;height:28px;color:var(--or);flex:none}
+.res-card .trend{position:absolute;right:18px;top:14px;width:84px;height:48px;color:var(--or);opacity:.55}
+.res-card .kf{display:block;font-family:var(--d);font-weight:700;font-size:clamp(30px,3vw,40px);letter-spacing:-.03em;color:var(--or);line-height:1;margin:4px 0 8px}
+.res-card p{margin:0;color:#3F3A35;font-size:15.5px;line-height:1.5}
+.cs-l .btn{align-self:flex-start;min-height:44px;font-size:14px;padding:0 18px;margin-top:auto}
+.cs-m{border-left:1px solid var(--line);padding-left:clamp(18px,2.6vw,36px)}
+.cs-m h4{display:flex;align-items:center;gap:12px;margin:0 0 8px;font-family:var(--d);font-weight:600;font-size:22px;letter-spacing:-.015em}
+.cs-m h4 svg{width:28px;height:28px;color:var(--or)}
+.did{list-style:none;margin:0;padding:0;counter-reset:d}
+.did li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line);counter-increment:d;font-size:16px;line-height:1.45}
+.did li:last-child{border-bottom:0}
+.did li::before{content:counter(d,decimal-leading-zero);font-family:var(--d);font-size:22px;font-weight:500;color:#C9C2BB;letter-spacing:-.02em}
+.cs-r{position:relative;min-height:360px}
+.cs-r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;border-radius:24px;box-shadow:0 0 0 1px var(--line),0 18px 40px rgba(20,18,16,.12);transform:translateY(18px);opacity:0;transition:transform .7s cubic-bezier(.2,.8,.2,1) .1s,opacity .5s .1s}
+.cs-r .poster{position:absolute;inset:0;border-radius:24px;background:linear-gradient(160deg,var(--or2),var(--or));color:#fff;padding:26px;display:flex;flex-direction:column;justify-content:space-between;transform:translateY(18px);opacity:0;transition:transform .7s cubic-bezier(.2,.8,.2,1) .1s,opacity .5s .1s}
+.cs-r .poster b{font-family:var(--d);font-size:32px;font-weight:700;letter-spacing:-.03em;line-height:1}
+.cs-r .poster span{font-size:15px;opacity:.9}
+.ci.open .cs-r img,.ci.open .cs-r .poster{transform:none;opacity:1}
+
+/* steps */
+.how{background:var(--warm);border-radius:clamp(24px,3vw,40px);padding:clamp(28px,5vw,64px)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;position:relative;counter-reset:s}
+.steps::before{content:"";position:absolute;left:24px;right:calc(20% - 14px);top:24px;height:2px;background:repeating-linear-gradient(90deg,var(--or) 0 8px,transparent 8px 14px);opacity:.6}
+.st{position:relative;counter-increment:s}
+.st::before{content:counter(s);display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--or);color:#fff;font-family:var(--d);font-weight:500;font-size:16px;position:relative;box-shadow:0 0 0 6px var(--warm)}
+.st b{display:block;font-family:var(--d);font-weight:500;font-size:19px;letter-spacing:-.02em;margin:20px 0 8px;line-height:1.2}
+.st p{margin:0;font-size:15px;color:var(--muted);line-height:1.5}
+
+/* hr */
+.hr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start;border-top:1.5px solid var(--ink);padding-top:clamp(28px,4vw,48px)}
+.facts{margin:0;display:flex;flex-direction:column}
+.facts div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.facts dt{color:var(--muted);font-size:15px}
+.facts dd{margin:0;font-weight:500}
+
+/* contact */
+.contact{background:var(--or);color:#fff;border-radius:clamp(24px,3vw,40px);padding:clamp(32px,6vw,80px);position:relative;overflow:hidden}
+.contact::after{content:"";position:absolute;right:-90px;bottom:-140px;width:360px;height:360px;border-radius:50%;background:rgba(255,255,255,.14)}
+.contact .label{color:rgba(255,255,255,.85)}.contact .label::before{background:#fff}
+.contact h2{font-size:clamp(30px,4.6vw,56px);max-width:18ch;position:relative}
+.contact p{max-width:48ch;margin:20px 0 30px;color:rgba(255,255,255,.88);position:relative}
+.contact .ctas{display:flex;flex-wrap:wrap;gap:10px;position:relative;z-index:1}
+.contact .btn{background:#fff;color:var(--ink)}
+.contact .btn:hover{background:var(--ink);color:#fff}
+.contact .btn.line{background:none;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.7)}
+.contact .btn.line:hover{background:#fff;color:var(--ink)}
+.phone{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px;position:relative;z-index:1}
+.phone a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:99px;background:rgba(255,255,255,.16);color:#fff;font-weight:500;font-size:15px;text-decoration:none;transition:background .2s}
+.phone a:hover{background:rgba(255,255,255,.28)}
+.phone small{opacity:.75;font-size:13px}
+footer{padding-block:28px calc(28px + env(safe-area-inset-bottom,0px));font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+.rv{transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i,0)*70ms)}
+.rv.pre{opacity:0;transform:translateY(22px)}
+
+@media (max-width:960px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:30px}.steps::before{display:none}.ci-b{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.cs-r{grid-column:1/-1;min-height:0;height:460px;max-width:300px}.hr{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:780px){
+  .top nav{display:none}
+  .hero-g{grid-template-columns:minmax(0,1fr)}
+  .segs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ci-h{grid-template-columns:48px minmax(0,1fr) 44px;gap:12px;padding:20px 4px}
+  .ci .no{display:none}
+  .lg{width:48px;height:48px;border-radius:13px;grid-row:1/3}
+  .ci .nm{font-size:22px}
+  .ci .mt{grid-column:2/3;grid-row:2;text-align:left;max-width:none;font-size:14px;margin-top:-6px}
+  .ci .go{grid-row:1/3;grid-column:3}
+  .hint{display:none}
+  .ci-b{grid-template-columns:minmax(0,1fr);padding:4px 4px 32px}
+  .cs-m{border-left:0;padding-left:0}
+  .cs-r{height:440px;max-width:380px;width:100%}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .kpi span{flex-basis:100%}
+  .role{font-size:13px}
+  .nums{grid-template-columns:minmax(0,1fr)}
+  .n{display:flex;align-items:baseline;gap:14px;padding:18px 20px}
+  .n span{margin:0}
+  .segs{grid-template-columns:minmax(0,1fr)}
+  .seg{min-height:84px;padding:20px}
+  .steps{grid-template-columns:minmax(0,1fr)}
+  .st{padding-left:66px}
+  .st::before{position:absolute;left:0;top:0}
+  .st b{margin-top:10px}
+  .contact .ctas .btn{flex:1 1 100%}
+  .facts div{grid-template-columns:minmax(0,1fr);gap:2px}
+}
+@media (min-width:1760px){body{zoom:1.2}}
+@media (min-width:2300px){body{zoom:1.5}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv.pre{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#"><i></i>Даниал</a>
+    <nav aria-label="Разделы"><a href="#cases">Кейсы</a><a href="#how">Как работаю</a><a href="#about">Обо мне</a><a href="#contact">Контакты</a></nav>
+    <a class="btn" href="#contact">Связаться</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-g">
+      <div>
+        <p class="role">SMM-маркетолог · опыт более 5 лет</p>
+        <h1>Даниал<br><span>Нарымбаев</span></h1>
+        <p class="sub">Строю контент, который продаёт</p>
+        <div class="kpi"><span>Два ключевых показателя:</span><b>лояльность</b><b>продажи</b></div>
+        <div class="ctas" id="hero-ctas"><a class="btn line" href="#cases">Смотреть кейсы <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></div>
+      </div>
+          </div>
+    <div class="nums">
+      <div class="n rv" style="--i:0"><b>5<em>+</em></b><span>лет в SMM и маркетинге (5 лет 8 месяцев)</span></div>
+      <div class="n rv" style="--i:1"><b>30<em>+</em></b><span>проектов за плечами</span></div>
+      <div class="n rv" style="--i:2"><b>13</b><span>разных ниш</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="fit" style="padding-top:clamp(30px,4vw,50px)">
+  <div class="wrap">
+    <p class="label rv">Кому подхожу</p>
+    <h2 class="h2 rv">Сегменты, где контент помогает продавать</h2>
+    <div class="segs" id="segs"></div>
+  </div>
+</section>
+
+<section id="cases" style="padding-top:clamp(30px,4vw,50px)">
+  <div class="wrap">
+    <p class="label rv">Кейсы</p>
+    <div class="cases-head rv"><h2 class="h2">Проекты, с которыми я работал</h2><p>Нажмите на проект, чтобы раскрыть</p></div>
+    <ol class="idx" id="idx"></ol>
+  </div>
+</section>
+
+<section id="how" style="padding-top:clamp(30px,4vw,50px)">
+  <div class="wrap">
+    <div class="how">
+      <p class="label rv">Как я работаю</p>
+      <h2 class="h2 rv">От первого созвона до масштаба</h2>
+      <ol class="steps">
+        <li class="st rv" style="--i:0"><b>Созвон</b><p>В Zoom или Google Meet: вы рассказываете о бизнесе, продукте и задаче.</p></li>
+        <li class="st rv" style="--i:1"><b>Аудит</b><p>Разбираю аккаунт, аудиторию и продукт, нахожу, что мешает контенту продавать.</p></li>
+        <li class="st rv" style="--i:2"><b>Организация</b><p>Сценарии, контент-план на 1–2 недели, организация съёмок.</p></li>
+        <li class="st rv" style="--i:3"><b>Реализация</b><p>Съёмки, монтаж и публикации по плану.</p></li>
+        <li class="st rv" style="--i:4"><b>Тест и масштабирование</b><p>Смотрю на данные, оставляю то, что работает, и усиливаю это.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="about" style="padding-top:0">
+  <div class="wrap">
+    <div class="hr">
+      <div>
+        <p class="label rv">Коротко для HR</p>
+        <h2 class="h2 rv">Маркетолог, который понимает продажи изнутри</h2>
+      </div>
+      <dl class="facts rv">
+        <div><dt>Опыт</dt><dd>5 лет 8 месяцев</dd></div>
+        <div><dt>Город</dt><dd>Алматы, готов к командировкам</dd></div>
+        <div><dt>Формат</dt><dd>Гибрид или офис · полная, частичная или проектная занятость</dd></div>
+        <div><dt>Языки</dt><dd>Казахский — родной, русский — C2, английский — B1</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <p class="label">Контакты</p>
+      <h2>Обсудим, как контент может приносить лояльность и продажи</h2>
+      <p>Напишите, чем занимается компания и какая задача стоит. Отвечу в течение дня.</p>
+      <div class="ctas" id="ctas"></div>
+      <div class="phone" id="cdet"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>Даниал · SMM и маркетинг</span><span>Шымкент · Алматы · Астана</span></div></footer>
+
+<script>
+{
+/* ---- Fill these in as they arrive; empty values hide their buttons ---- */
+const PROFILE={phone:"+7 (747) 822-61-34",whatsapp:"77478226134",email:"qlaybe@gmail.com",telegram:"",resume:"https://almaty.hh.kz/resume/076912baff0d9ca0ee0039ed1f487a67386178",photo:""};
+
+const SEGMENTS=["B2B-сегмент","Образование","Медицина","Консалтинг","Производство","Услуги"];
+
+const CASES=[
+  {name:"Tursun Systems",meta:"Консалтинг для бизнеса",logo:"img/logo-tursun.png",lb:"#ffffff",shot:"img/shot-tursun.jpg",
+   sub:"Консалтинг / Контент для предпринимателей",role:"SMM · март 2025 — сейчас",
+   ctx:"Компания помогает предпринимателям малого и среднего бизнеса: диагностика, внедрение CRM, выстраивание отдела продаж, KPI и отчётность.",
+   goal:"Нужно было делать контент, который говорит с собственниками на их языке и закрывает реальные боли.",
+   did:["Вёл контент компании","Параллельно участвовал в процессах продаж","Изнутри разбирался в услугах: диагностика, CRM, отдел продаж, KPI","Строил контент вокруг болей ЦА: нестабильные продажи, зависимость бизнеса от владельца"],
+   key:"",res:"Контент говорил на языке предпринимателей МСБ и опирался на реальные задачи клиентов, которые компания решала в продажах.",link:"https://tursun.kz",linkL:"Смотреть сайт"},
+  {name:"Excourse",meta:"Образование за рубежом",logo:"img/logo-excourse.png",lb:"#4e4dc7",fill:1,shot:"img/shot-excourse.jpg",
+   sub:"Образование / Поступление в зарубежные вузы",role:"Senior SMM · ноябрь 2024 — июнь 2026",
+   ctx:"Компания помогает поступить в зарубежные вузы на гранты и стипендии. Аудитория узкая, а Instagram не был каналом привлечения клиентов.",
+   goal:"Нужно было построить канал привлечения через Instagram и не выжечь узкую аудиторию.",
+   did:["Построил канал привлечения клиентов через Instagram с нуля","Запустил контент-завод и увеличил объём публикаций","Системно тестировал форматы и офферы","Выстроил воронку по лестнице Ханта, чтобы растить новую аудиторию"],
+   key:"~15%",res:"общей выручки компании стал приносить Instagram.",link:"https://www.instagram.com/excourse.kz/",linkL:"Смотреть аккаунт"},
+  {name:"Клиника Aston",meta:"Медицина · похудение",logo:"img/logo-aston.png",lb:"#f7f7f7",shot:"img/shot-aston.jpg",
+   sub:"Медицина / Сопровождение снижения веса",role:"SMM-менеджер · апрель 2024 — февраль 2026",
+   ctx:"Клиника ведёт пациентов по снижению веса. Нужно было объяснить, почему медицинское сопровождение лучше самостоятельного приёма препаратов.",
+   goal:"Нужно было донести ценность сопровождения, а не просто продавать препарат.",
+   did:["Выстроил коммуникацию вокруг ценности медицинского сопровождения","Через отдел продаж собрал страхи, боли и возражения клиентов","Перестроил под них контент в Instagram","Переделал рекламные креативы под реальные возражения"],
+   key:"",res:"Часть возражений закрывалась ещё до разговора с менеджером, цикл сделки сократился.",link:"https://www.instagram.com/aston.almaty/",linkL:"Смотреть аккаунт"},
+  {name:"Face to Face",meta:"Медклиника, люкс-сегмент",logo:"img/logo-f2f.png",lb:"#ffffff",shot:"img/shot-f2f.jpg",
+   sub:"Эстетическая медицина / Люкс-сегмент",role:"Senior SMM · февраль 2025 — май 2026",
+   ctx:"Клиника с хорошим LTV, но высоким барьером входа: чек от 300\u00a0000\u00a0₸ ограничивал приток новых клиентов.",
+   goal:"Нужно было снизить порог первой покупки и при этом не увести клинику в минус.",
+   did:["Выстроил бренд-маркетинг и позиционирование клиники в люкс-сегменте","Вместе с коммерческим директором разработал систему Cash Now","Собрал входной продукт: консультация + первая процедура","Просчитал экономику, чтобы тест гипотезы не уводил клинику в минус"],
+   key:"~50\u00a0000\u00a0₸",res:"стоит входной продукт, который переводит клиентов в основной продукт с высоким чеком.",link:"https://www.instagram.com/facetoface.kz/",linkL:"Смотреть аккаунт"},
+  {name:"UP STORY",meta:"Партнёр · коммерческий блок",logo:"",lb:"",shot:"",
+   sub:"Запуск компании / Партнёр",role:"Маркетолог, партнёр · февраль 2026 — июль 2026",
+   ctx:"Новая компания, которую я запускал как партнёр. Коммерческого блока и потока клиентов на старте не было.",
+   goal:"Нужно было с нуля построить продажи, маркетинг и поток клиентов.",
+   did:["На старте сам продавал и общался с клиентами","Собрал отдел продаж и внедрил CRM","Тестировал офферы и креативы, запускал рекламу, искал рабочие связки","Организовал серию офлайн-мастер-классов по маркетингу: программа, площадка, проведение"],
+   key:"3 человека",res:"в отделе продаж, собранном с нуля, плюс CRM и рабочие рекламные связки.",link:"",linkL:""},
+  {name:"MACAN SHYMKENT",meta:"Ритейл · обувь и одежда",logo:"img/logo-macan.png",lb:"#cdfa50",shot:"img/shot-macan.jpg",
+   sub:"Ритейл / Обувь и одежда",role:"SMM → руководитель отдела развития · декабрь 2023 — ноябрь 2025",
+   ctx:"Магазин кроссовок и одежды в Шымкенте. Пришёл SMM-специалистом и отвечал за весь цикл производства контента.",
+   goal:"Нужно было вести контент и параллельно находить новые каналы роста через партнёрства.",
+   did:["Стратегия, идеи, съёмки, монтаж и публикации","Сам искал локации, договаривался с актёрами, моделями и блогерами","Возглавил отдел развития: гипотезы, affiliate-маркетинг, коллаборации","Считал экономику каждой коллаборации и разрабатывал механику акций"],
+   key:"2 года",res:"путь от SMM-специалиста до руководителя отдела развития.",link:"https://www.instagram.com/macan.shymkent/",linkL:"Смотреть аккаунт"},
+  {name:"Master Coffee",meta:"Сеть кофеен, Алматы",logo:"img/logo-master.png",lb:"#f7f7f7",shot:"img/shot-master.jpg",
+   sub:"HoReCa / Запуск кофейни",role:"SMM-менеджер · ноябрь 2024",
+   ctx:"Новая кофейня сети открывалась на высококонкурентном рынке Алматы.",
+   goal:"Нужно было быстро упаковать аккаунт и выделиться на фоне сильных конкурентов.",
+   did:["Продумал концепции контента и написал сценарии","Снимал и монтировал","Организовал весь продакшн «под ключ»","Делал контент в формате заказчика, сохраняя стиль бренда"],
+   key:"1 неделя",res:"чтобы полностью поднять визуал и собрать продающую ленту для запуска.",link:"https://www.instagram.com/mastercoffee.kz/",linkL:"Смотреть аккаунт"},
+  {name:"Embassy",meta:"Фитнес-клуб, Шымкент",logo:"img/logo-embassy.png",lb:"#f6f6f6",shot:"img/shot-embassy.jpg",
+   sub:"Фитнес / Клуб в центре Шымкента",role:"",
+   ctx:"Рынок Шымкента с высокой конкуренцией фитнес-залов за стоимость лида. Рекламные креативы начали выгорать.",
+   goal:"Нужно было удержать поток заявок, когда старые креативы перестали работать.",
+   did:["Сместил фокус с креативов на переупаковку оффера","Пересчитал юнит-экономику","Тестировал рассрочку на годовой абонемент: 7+7 и 6+6","Внедрил сервис для работы с холодной базой"],
+   key:"",res:"Оффер переупакован под рынок, а клиенты, оставлявшие заявку давно, вернулись в воронку.",link:"https://www.instagram.com/embassy.kz/",linkL:"Смотреть аккаунт"}
+];
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>/^https:\/\//.test(u)||/^data:image\//.test(u)||/^img\//.test(u)?u:"";
+const arrow='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>';
+const plus='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';
+
+$("#segs").innerHTML=SEGMENTS.map((s,i)=>'<div class="seg rv" style="--i:'+i+'"><b>'+esc(s)+'</b><i></i></div>').join("");
+
+const ICO_RES='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l2.4 1.7 2.9-.2.9 2.8 2.4 1.7-.9 2.8.9 2.8-2.4 1.7-.9 2.8-2.9-.2L12 21.5l-2.4-1.7-2.9.2-.9-2.8-2.4-1.7.9-2.8-.9-2.8 2.4-1.7.9-2.8 2.9.2z"/><path d="M8.5 12.2l2.4 2.4 4.6-4.8"/></svg>';
+const ICO_DID='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>';
+const TREND='<svg class="trend" viewBox="0 0 84 48" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 42l22-20 14 12 36-30"/><path d="M58 4h18v18"/></svg>';
+$("#idx").innerHTML=CASES.map((c,i)=>{
+  const link=safeUrl(c.link),no=String(i+1).padStart(2,"0");
+  const logo=c.logo?'<span class="lg'+(c.fill?' fill':'')+'" style="--lb:'+esc(c.lb)+'"><img src="'+esc(c.logo)+'" alt="" loading="lazy"></span>':'<span class="lg txt">'+esc(c.name.split(" ").map(w=>w[0]).join("").slice(0,2))+'</span>';
+  const left='<div class="cs-l"><div class="cs-sub">'+esc(c.sub)+(c.role?'<small>'+esc(c.role)+'</small>':'')+'</div>'
+    +'<p class="cs-ctx">'+esc(c.ctx)+'</p><p class="cs-goal">'+esc(c.goal)+'</p>'
+    +'<div class="res-card">'+TREND+'<div class="rh">'+ICO_RES+'Результат</div>'+(c.key?'<b class="kf">'+esc(c.key)+'</b>':'')+'<p>'+esc(c.res)+'</p></div>'
+    +(link?'<a class="btn line" href="'+esc(link)+'" target="_blank" rel="noopener">'+esc(c.linkL||"Смотреть аккаунт")+' '+arrow+'</a>':'')+'</div>';
+  const mid='<div class="cs-m"><h4>'+ICO_DID+'Что я сделал</h4><ol class="did">'+c.did.map(d=>'<li><span>'+esc(d)+'</span></li>').join("")+'</ol></div>';
+  const right='<div class="cs-r">'+(c.shot?'<img src="'+esc(c.shot)+'" alt="Аккаунт '+esc(c.name)+'" loading="lazy">':'<div class="poster"><b>'+esc(c.name)+'</b><span>'+esc(c.meta)+'</span></div>')+'</div>';
+  return '<li class="ci rv'+(i===0?' open':'')+'"><button class="ci-h" aria-expanded="'+(i===0)+'" aria-controls="cp'+i+'"><span class="no">'+no+'</span>'+logo+'<span class="nm">'+esc(c.name)+'</span><span class="mt">'+esc(c.meta)+'</span><span class="go"><span class="hint"></span><span class="pl">'+plus+'</span></span></button>'
+   +'<div class="ci-p" id="cp'+i+'"><div><div class="ci-b">'+left+mid+right+'</div></div></div></li>';
+}).join("");
+$("#idx").addEventListener("click",e=>{
+  const b=e.target.closest(".ci-h");if(!b)return;
+  const li=b.parentNode,on=!li.classList.contains("open");
+  li.classList.toggle("open",on);b.setAttribute("aria-expanded",String(on));
+});
+
+const wa=PROFILE.whatsapp?"https://wa.me/"+PROFILE.whatsapp.replace(/\D/g,""):"";
+const tg=PROFILE.telegram?"https://t.me/"+PROFILE.telegram.replace(/^@/,""):"";
+const resume=safeUrl(PROFILE.resume);
+if(resume)$("#hero-ctas").insertAdjacentHTML("beforeend",'<a class="btn" href="'+esc(resume)+'" target="_blank" rel="noopener">Резюме на hh.kz '+arrow+'</a>');
+$("#ctas").innerHTML=(wa?'<a class="btn" href="'+esc(wa)+'" target="_blank" rel="noopener">Написать в WhatsApp '+arrow+'</a>':'')
+  +(tg?'<a class="btn line" href="'+esc(tg)+'" target="_blank" rel="noopener">Telegram</a>':'')
+  +(resume?'<a class="btn line" href="'+esc(resume)+'" target="_blank" rel="noopener">Резюме на hh.kz '+arrow+'</a>':'');
+$("#cdet").innerHTML='<a href="tel:'+esc(PROFILE.phone.replace(/[^\d+]/g,""))+'"><small>Телефон</small>'+esc(PROFILE.phone)+'</a>'
+  +(wa?'<a href="'+esc(wa)+'" target="_blank" rel="noopener"><small>WhatsApp</small>wa.me/'+esc(PROFILE.whatsapp)+'</a>':'')
+  +(PROFILE.email?'<a href="mailto:'+esc(PROFILE.email)+'"><small>Почта</small>'+esc(PROFILE.email)+'</a>':'');
+
+addEventListener("scroll",()=>$("#top").classList.toggle("sc",scrollY>8),{passive:true});
+if("IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion: reduce)").matches){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove("pre");io.unobserve(e.target)}}),{rootMargin:"0px 0px -6% 0px"});
+  document.querySelectorAll(".rv").forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add("pre");io.observe(el)}});
+  setTimeout(()=>document.querySelectorAll(".rv.pre").forEach(el=>{if(el.getBoundingClientRect().top<innerHeight)el.classList.remove("pre")}),2000);
+}
+}
+</script>
+</body>
+</html>
